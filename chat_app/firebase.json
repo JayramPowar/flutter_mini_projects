@@ -1,0 +1,39 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "flutter-chat-app-4955f",
+          "appId": "1:1054566010960:android:af3b9749e5bf7e54a80155",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "flutter-chat-app-4955f",
+          "configurations": {
+            "android": "1:1054566010960:android:af3b9749e5bf7e54a80155",
+            "ios": "1:1054566010960:ios:71476ef75ad44642a80155",
+            "macos": "1:1054566010960:ios:71476ef75ad44642a80155",
+            "web": "1:1054566010960:web:4d50f41f90fdaa1da80155",
+            "windows": "1:1054566010960:web:ffad09f8f7f8cdf7a80155"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "disallowLegacyRuntimeConfig": true,
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ]
+    }
+  ]
+}
